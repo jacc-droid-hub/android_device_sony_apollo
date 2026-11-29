@@ -15,9 +15,3 @@ ro.vendor.xperiaparts.stamina.node=/sys/devices/virtual/input/clearpad/stamina_m
 ro.vendor.xperiaparts.ultradim.node=/sys/class/leds/wled/fs_curr_ua
 vendor.ultra_dim.default=19500
 vendor.ultra_dim.low=5000
-
-# XperiaParts refresh rate: Sony's panel fps mode. On the apollo panels "on" (1) runs the panel at
-# about 48 Hz (measured on panel 8: 145 vs 185 display interrupts/s); there is no faster mode.
-ro.vendor.xperiaparts.fps.node=/sys/devices/dsi_panel_driver/fps_mode
-ro.vendor.xperiaparts.fps.values=48=1,60=0
-ro.vendor.xperiaparts.fps.default=60
