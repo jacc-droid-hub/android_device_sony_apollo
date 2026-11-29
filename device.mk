@@ -43,7 +43,8 @@ PRODUCT_COPY_FILES += \
 # Stock Sony camera (the apps and the cacao service come from vendor/sony/xz2c)
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/permissions/privapp-permissions-sony-camera.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-sony-camera.xml \
-    $(LOCAL_PATH)/configs/permissions/sony-camera-default-permissions.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/sony-camera-default-permissions.xml
+    $(LOCAL_PATH)/configs/permissions/sony-camera-default-permissions.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/sony-camera-default-permissions.xml \
+    $(LOCAL_PATH)/configs/sysconfig/sony-camera-sysconfig.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/sony-camera-sysconfig.xml
 
 # HW crypto
 PRODUCT_PACKAGES += \
