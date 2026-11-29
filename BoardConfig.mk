@@ -16,7 +16,7 @@ TARGET_OTA_ASSERT_DEVICE := H8314,H8324,apollo,apollo_dual,xz2c,xz2c_dual
 TARGET_HW_DISK_ENCRYPTION := true
 
 # Display
-TARGET_SCREEN_DENSITY := 480
+TARGET_SCREEN_DENSITY := 360
 
 # Kernel
 TARGET_KERNEL_CONFIG := tama_apollo_defconfig
