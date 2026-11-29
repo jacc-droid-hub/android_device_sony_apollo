@@ -46,7 +46,8 @@
 
     <!-- Default screen brightness setting.
          Must be in the range specified by minimum and maximum. -->
-    <integer name="config_screenBrightnessSettingDefault">128</integer>
+    <!-- 22 = 50% on the brightness slider (matches def_screen_brightness) -->
+    <integer name="config_screenBrightnessSettingDefault">22</integer>
 
     <!-- Minimum allowable screen brightness to use in a very dark room.
          This value sets the floor for the darkest possible auto-brightness
