@@ -4,17 +4,17 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-# Inherit from xz2c device
-$(call inherit-product, device/sony/xz2c/device.mk)
+# Inherit from apollo device
+$(call inherit-product, device/sony/apollo/device.mk)
 
 # Inherit some common Lineage stuff.
-$(call inherit-product, vendor/rr/config/common_full_phone.mk)
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Cromite webview on microG (WITH_GMS=true) builds; vendor/cromite decides, see its Android.mk
 $(call inherit-product-if-exists, vendor/cromite/config.mk)
 
-PRODUCT_NAME := rr_xz2c
-PRODUCT_DEVICE := xz2c
+PRODUCT_NAME := lineage_apollo
+PRODUCT_DEVICE := apollo
 PRODUCT_MANUFACTURER := Sony
 PRODUCT_BRAND := Sony
 PRODUCT_MODEL := Xperia XZ2 Compact

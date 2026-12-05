@@ -16,18 +16,18 @@
 # One branch builds both LineageOS 17.1 and RR-Q: offer the product whose vendor config exists.
 ifneq ($(wildcard vendor/rr/config/common_full_phone.mk),)
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/rr_xz2c.mk
+    $(LOCAL_DIR)/rr_apollo.mk
 
 COMMON_LUNCH_CHOICES := \
-    rr_xz2c-user \
-    rr_xz2c-userdebug \
-    rr_xz2c-eng
+    rr_apollo-user \
+    rr_apollo-userdebug \
+    rr_apollo-eng
 else
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_xz2c.mk
+    $(LOCAL_DIR)/lineage_apollo.mk
 
 COMMON_LUNCH_CHOICES := \
-    lineage_xz2c-user \
-    lineage_xz2c-userdebug \
-    lineage_xz2c-eng
+    lineage_apollo-user \
+    lineage_apollo-userdebug \
+    lineage_apollo-eng
 endif

@@ -7,7 +7,7 @@
 $(call inherit-product, $(SRC_TARGET_DIR)/product/product_launched_with_o_mr1.mk)
 
 # Get non-open-source specific aspects
-$(call inherit-product-if-exists, vendor/sony/xz2c/xz2c-vendor.mk)
+$(call inherit-product-if-exists, vendor/sony/apollo/apollo-vendor.mk)
 
 # Boot animation
 TARGET_SCREEN_HEIGHT := 2160
@@ -40,7 +40,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/audio/sound_trigger_mixer_paths_wcd9340.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sound_trigger_mixer_paths_wcd9340.xml \
     $(LOCAL_PATH)/audio/sound_trigger_platform_info.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sound_trigger_platform_info.xml
 
-# Stock Sony camera (the apps and the cacao service come from vendor/sony/xz2c)
+# Stock Sony camera (the apps and the cacao service come from vendor/sony/apollo)
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/permissions/privapp-permissions-sony-camera.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-sony-camera.xml \
     $(LOCAL_PATH)/configs/permissions/sony-camera-default-permissions.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/sony-camera-default-permissions.xml \
