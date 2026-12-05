@@ -10,10 +10,8 @@ $(call inherit-product, device/sony/xz2c/device.mk)
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
-# Cromite webview on microG builds (WITH_GMS=true; RR sets it for FOSS builds in the line above)
-ifeq ($(WITH_GMS),true)
+# Cromite webview on microG (WITH_GMS=true) builds; vendor/cromite decides, see its Android.mk
 $(call inherit-product-if-exists, vendor/cromite/config.mk)
-endif
 
 PRODUCT_NAME := lineage_xz2c
 PRODUCT_DEVICE := xz2c
