@@ -36,3 +36,7 @@ BOARD_VNDK_RUNTIME_DISABLE := true
 
 # Inherit from the proprietary version
 -include vendor/sony/apollo/BoardConfigVendor.mk
+
+# Recovery at the stock density bucket (stock 480 dpi; Android itself runs lower, which made
+# recovery small)
+TARGET_RECOVERY_DENSITY := xxhdpi
