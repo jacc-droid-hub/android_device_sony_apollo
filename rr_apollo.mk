@@ -10,9 +10,6 @@ $(call inherit-product, device/sony/apollo/device.mk)
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/rr/config/common_full_phone.mk)
 
-# Cromite webview on microG (WITH_GMS=true) builds; vendor/cromite decides, see its Android.mk
-$(call inherit-product-if-exists, vendor/cromite/config.mk)
-
 PRODUCT_NAME := rr_apollo
 PRODUCT_DEVICE := apollo
 PRODUCT_MANUFACTURER := Sony

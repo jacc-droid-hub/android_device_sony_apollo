@@ -16,12 +16,6 @@ ro.vendor.xperiaparts.ultradim.node=/sys/class/leds/wled/fs_curr_ua
 vendor.ultra_dim.default=19500
 vendor.ultra_dim.low=5000
 
-# XperiaParts charge profile: FG aging profiles 0 (4380 mV) .. 3 (4250 mV)
-ro.vendor.xperiaparts.aging.node=/sys/class/power_supply/bms/batt_aging_level
-ro.vendor.xperiaparts.aging.min=3
-ro.vendor.xperiaparts.aging.max_mv=4380
-ro.vendor.xperiaparts.aging.min_mv=4250
-
 # XperiaParts: stock screen density (Display density switch, stock-size unlock pattern)
 ro.vendor.xperiaparts.stock_density=480
 
@@ -29,5 +23,6 @@ ro.vendor.xperiaparts.stock_density=480
 ro.vendor.recovery.usb.vid=0x0FCE
 ro.vendor.recovery.usb.adb.pid=0x31F9
 
-# Sony USB product ID suffix (0x<mode>1F9): XperiaParts USB mass storage uses 0xE1F9 / 0x61F9 (+adb)
+# Sony USB product ID suffix (0x<mode>1F9): tama-common's USB configs and XperiaParts USB
+# mass storage build their product IDs from it
 ro.vendor.usb.pid_suffix=1F9
