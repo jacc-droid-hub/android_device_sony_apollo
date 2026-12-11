@@ -2,9 +2,6 @@
 vendor.display.enable_default_color_mode=1
 vendor.display.disable_hdr_lut_gen=1
 
-# NFC
-ro.vendor.nfc.ko=nxp_pn553_nfc
-
 # Netflix
 ro.netflix.bsp_rev=Q845-05000-1
 
@@ -18,6 +15,7 @@ vendor.ultra_dim.low=5000
 
 # XperiaParts: stock screen density (Display density switch, stock-size unlock pattern)
 ro.vendor.xperiaparts.stock_density=480
+# No panel_density: the panel (~483 ppi) is the stock density, which XperiaParts already offers
 
 # Recovery adb/sideload USB IDs: Sony's, as Android uses (see bootable/recovery etc/init.rc)
 ro.vendor.recovery.usb.vid=0x0FCE
